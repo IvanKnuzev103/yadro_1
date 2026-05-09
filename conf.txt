@@ -1,0 +1,4 @@
+read_delay_ms=2
+write_delay_ms=2
+move_delay_ms=1
+rewind_delay_ms=5
